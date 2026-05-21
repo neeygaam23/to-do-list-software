@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database (user data – don't commit personal tasks)
+data/*.db
+data/*.db-journal
+
+# PyInstaller output
+dist/
+build/
+*.spec
+
+# IDE folders
+.vscode/
+.idea/
+
+# Temporary OS files
+Thumbs.db
+desktop.ini
